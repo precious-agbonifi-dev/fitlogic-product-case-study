@@ -8,6 +8,11 @@
 - [Technology Controls | SOX Assurance in Practice](sox-assurance/README.md) — anonymised assurance experience and a synthetic evidence walkthrough.
 - [Innovation Consulting | From Discovery to Pilot](innovation-discovery-to-pilot/README.md) — fictional referral-service redesign and pilot decision criteria.
 
+## Interactive governance dashboards
+
+- [SOX Evidence Tracker | From Request to Review](https://precious-agbonifi-dev.github.io/sox-evidence-tracker/) · [Source and methodology](https://github.com/precious-agbonifi-dev/precious-agbonifi-dev.github.io/tree/main/sox-evidence-tracker)
+- [Technology Adoption Scorecard | Fix, Scale or Stop](https://precious-agbonifi-dev.github.io/technology-adoption-scorecard/) · [Source and methodology](https://github.com/precious-agbonifi-dev/precious-agbonifi-dev.github.io/tree/main/technology-adoption-scorecard)
+
 ## Product, analytics and delivery
 
 **Four independent portfolio projects** designed to demonstrate decision-making, trade-offs, research literacy, delivery planning and analytical fluency. None is affiliated with or sponsored by the companies mentioned.
