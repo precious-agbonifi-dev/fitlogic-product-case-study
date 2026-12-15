@@ -2,6 +2,8 @@
 
 ## Resilience, assurance and innovation
 
+**Flagship project:** [Before Go-Live: Resilient AI Service Lab](https://precious-agbonifi-dev.github.io/before-go-live/) · [Source and programme delivery pack](https://github.com/precious-agbonifi-dev/precious-agbonifi-dev.github.io/tree/main/before-go-live)
+
 - [Business Continuity | From Impact Assessment to Exercise](business-continuity/README.md) — anonymised experience and an illustrative exercise design.
 - [Technology Controls | SOX Assurance in Practice](sox-assurance/README.md) — anonymised assurance experience and a synthetic evidence walkthrough.
 - [Innovation Consulting | From Discovery to Pilot](innovation-discovery-to-pilot/README.md) — fictional referral-service redesign and pilot decision criteria.
