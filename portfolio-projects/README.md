@@ -1,4 +1,12 @@
-# PRODUCT / ANALYTICS / DELIVERY — Case Study Collection
+# Portfolio | Product, Delivery, Resilience and Governance
+
+## Resilience, assurance and innovation
+
+- [Business Continuity | From Impact Assessment to Exercise](business-continuity/README.md) — anonymised experience and an illustrative exercise design.
+- [Technology Controls | SOX Assurance in Practice](sox-assurance/README.md) — anonymised assurance experience and a synthetic evidence walkthrough.
+- [Innovation Consulting | From Discovery to Pilot](innovation-discovery-to-pilot/README.md) — fictional referral-service redesign and pilot decision criteria.
+
+## Product, analytics and delivery
 
 **Four independent portfolio projects** designed to demonstrate decision-making, trade-offs, research literacy, delivery planning and analytical fluency. None is affiliated with or sponsored by the companies mentioned.
 
