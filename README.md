@@ -1,12 +1,14 @@
 # FitLogic | B2C Fitness Product Case Study
 
-## Explore the wider Product & Analytics portfolio
+## Explore the wider portfolio
 
 Three additional independent case studies — [Spotify discovery & product teardown](portfolio-projects/spotify-discovery/README.md), [Uber rider website redesign & SQL analysis](portfolio-projects/uber-web-redesign/README.md), and [SpeakLab: Duolingo-inspired interactive practice MVP](portfolio-projects/duolingo-speaklab/README.md) — are collected in the [portfolio hub](portfolio-projects/README.md).
 
 **[Designed HTML portfolio showcase](portfolio-projects/index.html)** · [Interactive SpeakLab demo source](portfolio-projects/duolingo-speaklab/demo/index.html)
 
 > The case studies are independent exercises with synthetic data and proposed roadmaps, not engagements with Spotify, Uber or Duolingo. SpeakLab's browser demo uses rule-based simulated coaching, not a live generative AI model.
+
+Explore the [business continuity, SOX assurance and innovation case studies](portfolio-projects/README.md#resilience-assurance-and-innovation).
 
 ---
 
